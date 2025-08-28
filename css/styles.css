@@ -1,0 +1,42 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #e0caca;
+  color: #333;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 2em;
+}
+
+/* Contenedor tipo tabla */
+#container {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: #a3d2e0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Cada estudiante como fila */
+#container > div {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Encabezado tipo tabla */
+#container > div.header {
+  font-weight: bold;
+  background-color: #3498db;
+  color: white;
+}
+
+/* Hover en filas */
+#container > div:not(.header):hover {
+  background-color: #f1f1f1;
+}
